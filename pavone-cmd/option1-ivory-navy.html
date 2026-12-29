@@ -1,68 +1,504 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Option 1 — Cinematic Editorial | Pavone Capital</title><meta name=description content='Pavone Capital Management and Developments — Edmonton developments and capital management.'><style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#161616;background:#fffff0;line-height:1.55}img{display:block;max-width:100%}a{color:inherit}
-header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 4vw;background:rgba(255,255,240,.94);backdrop-filter:blur(14px);border-bottom:1px solid #e8e0cc}
-.brand{display:flex;align-items:center;text-decoration:none;color:#0f2a43}.brand b{font-family:Georgia,serif;letter-spacing:.06em;font-size:26px;font-weight:600;display:block;line-height:1.1;white-space:nowrap}
-nav{display:flex;gap:22px;font-weight:650;font-size:14px}nav a{text-decoration:none}.call{background:#0f2a43;color:#fffff0;padding:11px 17px;border-radius:999px;text-decoration:none;font-weight:800;font-size:14px;white-space:nowrap}
-.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}.heroimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.35) 55%,rgba(0,0,0,.05)),linear-gradient(0deg,rgba(0,0,0,.55),transparent 55%)}
-.herotext{position:relative;padding:9vw 5vw 5vw;max-width:1050px}.eyebrow{color:#fffff0;text-transform:uppercase;letter-spacing:.2em;font-weight:850;font-size:12px}
-h1,h2{font-family:Georgia,serif;line-height:1.02;margin:.15em 0}h1{font-size:clamp(46px,7.5vw,96px)}h2{font-size:clamp(34px,4.5vw,58px)}.lead{font-size:clamp(17px,2vw,21px);max-width:760px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}.btn{display:inline-block;padding:15px 24px;border-radius:999px;text-decoration:none;font-weight:850;border:2px solid transparent;cursor:pointer;font:inherit}.gold{background:#0f2a43;color:#fffff0}.glass{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.7);backdrop-filter:blur(8px)}
-.stats{display:flex;gap:12px;flex-wrap:wrap}.stats div{background:rgba(255,255,255,.13);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.35);border-radius:16px;padding:13px 18px;min-width:130px}.stats b{font-size:26px;display:block;color:#fffff0}.stats span{font-size:13px}
-.strip{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;padding:6px;background:#0f2a43}.strip figure{margin:0;height:150px;overflow:hidden}.strip img{width:100%;height:100%;object-fit:cover;transition:.5s}.strip figure:hover img{transform:scale(1.08)}
-.about{display:grid;grid-template-columns:1.05fr 1fr;gap:5vw;align-items:center;padding:80px 5vw}.aboutimg{position:relative}.aboutimg>img:first-child{height:560px;width:100%;object-fit:cover}.aboutimg .small{position:absolute;right:-24px;bottom:-34px;width:46%;height:210px;object-fit:cover;border:8px solid #fff;box-shadow:0 24px 50px rgba(0,0,0,.25)}
-.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.chips span{background:#f7f2e7;border:1px solid #c9d4de;padding:9px 13px;border-radius:999px;font-weight:700;font-size:14px}
-.section{padding:75px 5vw}.sechead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px}.sechead p{max-width:360px;color:#666}
-.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.pcard{background:#fff;border:1px solid #e8e0cc;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.08)}.pimg{position:relative;height:250px;overflow:hidden}.pimg img{width:100%;height:100%;object-fit:cover;transition:.6s}.pcard:hover .pimg img{transform:scale(1.07)}.pimg span{position:absolute;left:14px;top:14px;background:#0f2a43;color:#fffff0;padding:7px 11px;border-radius:999px;font-size:11px;font-weight:850;text-transform:uppercase;letter-spacing:.05em}
-.pbody{padding:22px}.pbody h3{font-family:Georgia,serif;font-size:27px;margin:0}.addr{color:#0f2a43;font-weight:750}.spec{color:#555;font-size:14px}details{border-top:1px solid #eee;padding-top:12px}summary{cursor:pointer;font-weight:850;color:#0f2a43}
-.banner{position:relative;min-height:520px;display:flex;align-items:center;color:#fff;overflow:hidden}.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.banner:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.25))}.banner div{position:relative;padding:70px 5vw;max-width:850px}
-.igrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.inv{background:#0f2a43;color:#fffff0;padding:30px;border-top:5px solid #fffff0}.inv .icon{font-size:42px;color:#fffff0}.inv .min{color:#fffff0;font-weight:850;text-transform:uppercase;letter-spacing:.08em}.inv h3{font-family:Georgia,serif;font-size:29px}.note{color:#777}
-.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.person{display:flex;gap:16px;background:#faf7ef;padding:22px;border:1px solid #e8e0cc}.person h3{margin:0}.role{color:#0f2a43;font-weight:800;margin:2px 0}.person p{margin:4px 0}.avatar{flex:0 0 56px;height:56px;border-radius:50%;background:#0f2a43;color:#fffff0;display:grid;place-items:center;font-family:Georgia,serif;font-size:26px}
-.teamsec .sechead img{width:340px;height:170px;object-fit:cover}
-.contact{position:relative;padding:80px 5vw;display:flex;justify-content:flex-end}.contact>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.contact:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.15),rgba(0,0,0,.55))}
-.cbox{position:relative;background:rgba(255,255,255,.96);padding:36px;max-width:560px;width:100%;box-shadow:0 30px 70px rgba(0,0,0,.3)}form{display:grid;gap:11px;margin-top:20px}input,textarea{font:inherit;padding:14px;border:1px solid #ccc;width:100%}
-footer{background:#0f2a43;color:#fff;padding:38px 5vw;display:flex;justify-content:space-between;gap:24px;align-items:center}footer img{width:170px;background:#fff;padding:8px 12px;border-radius:8px}
-@media(max-width:900px){nav{display:none}.pgrid,.igrid,.tgrid{grid-template-columns:1fr}.about{grid-template-columns:1fr;padding-top:55px}.aboutimg>img:first-child{height:360px}.aboutimg .small{right:8px}.strip{grid-template-columns:repeat(4,1fr)}.strip figure{height:92px}.sechead{display:block}.teamsec .sechead img{width:100%;margin-top:18px}.hero{min-height:86vh}.brand b{font-size:21px}.call{padding:10px 12px}footer{flex-direction:column;text-align:center}.stats div{min-width:calc(50% - 6px)}}
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pavone Capital — Edmonton Real-Estate Developments &amp; Capital</title>
+<meta name="description" content="Pavone Capital develops purpose-built rental projects in Edmonton and offers three ways to participate: preferred equity, direct ownership, and fully secured lending.">
+<meta name="theme-color" content="#0f2a43">
+<style>
+/* Design tokens — 8pt spacing scale (Apple HIG / Material / Carbon / Atlassian common ground) */
+:root{
+  --navy:#0f2a43; --navy-2:#1b3d5c; --ivory:#fffff0; --paper:#faf7ef; --white:#fff;
+  --ink:#17242f; --muted:#3f5468; --line:#d8d2c2; --line-2:#b9c6d2;
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:40px; --s6:48px; --s8:64px; --s10:80px;
+  --radius:12px; --radius-lg:16px; --touch:44px; --max:1200px;
+  --shadow:0 1px 2px rgba(15,42,67,.06),0 8px 24px rgba(15,42,67,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:104px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);
+  font:400 1.0625rem/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto;background:#dbe4ec}
+a{color:var(--navy);text-underline-offset:3px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--navy);line-height:1.12;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.5rem,5.2vw,4rem)}
+h2{font-size:clamp(2rem,3.6vw,2.75rem)}
+h3{font-size:1.375rem}
+p{margin:0;max-width:68ch}
+.wrap{width:min(var(--max),100% - 48px);margin-inline:auto}
+.section{padding-block:var(--s10)}
+.eyebrow{font-size:.8125rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);margin-bottom:var(--s2)}
+.lead{font-size:1.1875rem;line-height:1.6;color:var(--muted)}
+/* Visible focus everywhere (WCAG 2.2 AA 2.4.7), never obscured by sticky header (2.4.11) */
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:4px}
+.dark :focus-visible,footer :focus-visible{outline-color:var(--ivory)}
+.skip{position:absolute;left:var(--s2);top:-100px;z-index:60;background:var(--navy);color:var(--ivory);
+  padding:12px 20px;border-radius:0 0 var(--radius) var(--radius);font-weight:700;min-height:var(--touch)}
+.skip:focus{top:0;color:var(--ivory)}
+/* Mockup notice — slim, non-sticky, clearly separate from the product UI */
+.notice{background:var(--paper);border-bottom:1px solid var(--line);font-size:.875rem;color:var(--muted)}
+.notice .wrap{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;padding-block:6px}
+.notice a{display:inline-flex;align-items:center;min-height:var(--touch);font-weight:700}
+/* Header: visible nav (NN/g — hidden nav slows people down), one primary CTA at far right */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,240,.97);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:var(--s3);min-height:72px}
+.brand{font-family:Georgia,serif;font-size:1.5rem;font-weight:600;letter-spacing:.04em;color:var(--navy);
+  text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;min-height:var(--touch)}
+nav.primary{margin-left:auto}
+nav.primary ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav.primary a{display:inline-flex;align-items:center;min-height:var(--touch);padding:8px 14px;border-radius:8px;
+  color:var(--ink);text-decoration:none;font-weight:600;font-size:.9375rem}
+nav.primary a:hover{background:var(--paper);text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;
+  border-radius:999px;border:2px solid var(--navy);font-weight:700;font-size:1rem;text-decoration:none;cursor:pointer}
+.btn-primary{background:var(--navy);color:var(--ivory)}
+.btn-primary:hover{background:var(--navy-2)}
+.btn-secondary{background:transparent;color:var(--navy)}
+.btn-secondary:hover{background:var(--paper)}
+.btn-light{background:var(--ivory);color:var(--navy);border-color:var(--ivory)}
+.header-cta{min-height:var(--touch);padding:8px 20px;font-size:.9375rem;white-space:nowrap}
+.menu-btn{display:none;margin-left:auto;min-width:var(--touch);min-height:var(--touch);padding:8px 16px;
+  background:transparent;border:2px solid var(--navy);border-radius:999px;font:inherit;font-weight:700;color:var(--navy);cursor:pointer}
+/* Hero: purpose at a glance — who, what, where, one primary action (NN/g homepage guidance) */
+.hero{padding-block:var(--s8) var(--s10)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:var(--s8);align-items:center}
+.hero .tagline{font-weight:700;color:var(--navy);margin-top:var(--s3)}
+.hero .lead{margin-top:var(--s3)}
+.actions{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s4)}
+.hero figure{margin:0}
+.hero figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-lg)}
+figcaption{font-size:.8125rem;color:var(--muted);margin-top:var(--s1)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3);margin:var(--s8) 0 0;padding-top:var(--s4);border-top:1px solid var(--line)}
+.stats div{min-width:0}
+.stats dt{font-size:.875rem;color:var(--muted);order:2}
+.stats dd{margin:0;font-family:Georgia,serif;font-size:2.25rem;line-height:1.1;color:var(--navy)}
+/* Start-here flow: three numbered steps, each linking to its section */
+.flow{background:var(--paper);border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3);list-style:none;margin:var(--s5) 0 0;padding:0;counter-reset:step}
+.steps li{background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);padding:var(--s4);box-shadow:var(--shadow)}
+.steps .num{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--ivory);
+  font-weight:800;margin-bottom:var(--s2)}
+.steps p{color:var(--muted);margin-top:var(--s1)}
+.steps a{display:inline-flex;align-items:center;min-height:var(--touch);font-weight:700;margin-top:var(--s1)}
+/* Section heads: one job per section, supporting line beside heading on desktop */
+.sec-head{display:grid;grid-template-columns:1.2fr .8fr;gap:var(--s5);align-items:end;margin-bottom:var(--s6)}
+.sec-head .lead{justify-self:end}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:center}
+.split img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-lg)}
+.split p + p{margin-top:var(--s2)}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s1);list-style:none;margin:var(--s3) 0 0;padding:0}
+.chips li{border:1px solid var(--line-2);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.9375rem;background:var(--white)}
+/* Filters: real buttons, pressed state announced, counts shown */
+.filters{display:flex;flex-wrap:wrap;gap:var(--s1);margin-bottom:var(--s4)}
+.filters button{min-height:var(--touch);padding:8px 20px;border-radius:999px;border:2px solid var(--navy);
+  background:transparent;color:var(--navy);font:inherit;font-weight:700;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--navy);color:var(--ivory)}
+.filter-status{font-size:.9375rem;color:var(--muted);margin-bottom:var(--s3)}
+/* Cards: equal height, status in words (never colour alone), 16:10 imagery (no layout shift) */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3)}
+.card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);
+  border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow)}
+.card[hidden]{display:none}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{display:flex;flex-direction:column;gap:var(--s1);padding:var(--s3);flex:1}
+.pill{align-self:flex-start;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  border:1.5px solid var(--navy);color:var(--navy);border-radius:999px;padding:4px 12px;background:var(--paper)}
+.addr{font-weight:700;color:var(--navy)}
+.spec{color:var(--muted);font-size:.9375rem}
+details{margin-top:auto;padding-top:var(--s1)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);min-height:var(--touch);font-weight:700;color:var(--navy);cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';font-size:1.375rem;line-height:1;flex:0 0 auto}
+details[open] summary::after{content:'\2212'}
+details p{color:var(--muted);font-size:.9375rem;padding-bottom:var(--s1)}
+/* Invest: dark band for contrast rhythm, minimum first, one action per option */
+.dark{background:var(--navy);color:var(--ivory)}
+.dark h2,.dark h3,.dark .eyebrow{color:var(--ivory)}
+.dark .lead{color:#d7e2ec}
+.inv{background:var(--navy-2);border:1px solid #35597c;border-radius:var(--radius-lg);padding:var(--s4);
+  display:flex;flex-direction:column;gap:var(--s1)}
+.inv .min{font-size:.8125rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#cfe0ee}
+.inv summary{color:var(--ivory)}
+.inv details p{color:#d7e2ec}
+.inv .btn{margin-top:var(--s2);align-self:flex-start}
+.note{margin-top:var(--s4);font-size:.9375rem;color:#d7e2ec}
+/* Team */
+.person{display:flex;gap:var(--s2);background:var(--white);border:1px solid var(--line);
+  border-radius:var(--radius-lg);padding:var(--s3);box-shadow:var(--shadow)}
+.avatar{flex:0 0 52px;height:52px;border-radius:50%;background:var(--navy);color:var(--ivory);
+  display:grid;place-items:center;font-family:Georgia,serif;font-size:1.375rem}
+.role{font-weight:700;color:var(--navy);font-size:.9375rem}
+.person p:last-child{color:var(--muted);font-size:.9375rem}
+/* Contact: labelled fields, autocomplete, required explained, honest submit outcome */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:var(--s8);align-items:start}
+.contact-list{list-style:none;margin:var(--s4) 0 0;padding:0;display:grid;gap:var(--s2)}
+.contact-list li{display:grid;gap:2px}
+.contact-list .k{font-size:.8125rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.contact-list a{display:inline-flex;align-items:center;min-height:var(--touch);font-weight:700;font-size:1.125rem}
+form{display:grid;gap:var(--s3);background:var(--white);border:1px solid var(--line);
+  border-radius:var(--radius-lg);padding:var(--s4);box-shadow:var(--shadow)}
+.field{display:grid;gap:6px}
+label{font-weight:700}
+.hint{font-size:.875rem;color:var(--muted)}
+input,textarea{font:inherit;color:var(--ink);background:var(--white);width:100%;
+  min-height:48px;padding:12px 16px;border:1.5px solid var(--muted);border-radius:var(--radius)}
+textarea{min-height:120px;resize:vertical}
+input:hover,textarea:hover{border-color:var(--navy)}
+.form-note{font-size:.875rem;color:var(--muted)}
+/* Footer */
+footer{background:var(--navy);color:var(--ivory);padding-block:var(--s8) var(--s6)}
+footer .brand{color:var(--ivory)}
+.foot-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:var(--s5)}
+footer nav ul{list-style:none;margin:0;padding:0;display:grid}
+footer nav a{display:inline-flex;align-items:center;min-height:var(--touch);color:var(--ivory);font-weight:600}
+footer .small{font-size:.875rem;color:#cfe0ee;margin-top:var(--s5);border-top:1px solid #35597c;padding-top:var(--s3)}
+/* Responsive: mobile-first behaviour, nav becomes a labelled menu (never just hidden) */
+@media(max-width:1020px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.split,.contact-grid{grid-template-columns:1fr;gap:var(--s5)}
+  .sec-head{grid-template-columns:1fr;gap:var(--s2)}
+  .sec-head .lead{justify-self:start}
+}
+@media(max-width:820px){
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center}
+  .header-cta{display:none}
+  nav.primary{position:absolute;inset:100% 0 auto 0;background:var(--ivory);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:var(--s2) 24px var(--s3)}
+  nav.primary[hidden]{display:none}
+  nav.primary ul{flex-direction:column;gap:0}
+  nav.primary a{width:100%;padding:12px 8px;font-size:1.0625rem;border-bottom:1px solid var(--line)}
+  nav.primary li:last-child a{border-bottom:0}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:var(--s4)}
+}
+@media(max-width:640px){
+  .wrap{width:calc(100% - 40px)}
+  .section{padding-block:var(--s8)}
+  .hero{padding-block:var(--s6) var(--s8)}
+  .grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr);gap:var(--s2)}
+  .stats dd{font-size:1.75rem}
+  .actions .btn{flex:1 1 100%}
+  form{padding:var(--s3)}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+</style>
+<noscript><style>@media(max-width:820px){.menu-btn{display:none}nav.primary{position:static;box-shadow:none;border:0;padding:0}nav.primary[hidden]{display:block}.header-in{flex-wrap:wrap;padding-block:8px}}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="notice"><div class="wrap"><span>Mockup — Option 1, ivory &amp; navy (provisional colours; exact Canva branding unverified). Imagery is illustrative.</span><a href="index.html">Compare all 3 options</a></div></div>
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="Pavone Capital — back to top">Pavone Capital</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" id="menu-btn">Menu</button>
+    <nav class="primary" id="primary-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#developments">Developments</a></li>
+        <li><a href="#invest">Invest</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary header-cta" href="#contact">Talk to Pavone</a>
+  </div>
+</header>
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-heading">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Edmonton, Alberta · Real-estate development &amp; capital</p>
+        <h1 id="hero-heading">Edmonton developments, built for <span style="white-space:nowrap">long-term</span> investors.</h1>
+        <p class="tagline">Trust. Stability. Profitability.</p>
+        <p class="lead">Pavone Capital creates value in Edmonton real estate — landmark, purpose-built rental developments in strategic locations, with three clear ways to participate.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#contact">Talk to Pavone</a>
+          <a class="btn btn-secondary" href="#developments">View developments</a>
+        </div>
+      </div>
+      <figure>
+        <img src="https://roadtripalberta.com/wp-content/uploads/2019/09/Edmonton-River-Valley-Summer-homepage.jpg" alt="Edmonton skyline above the river valley" width="1200" height="900" fetchpriority="high">
+        <figcaption>Edmonton, Alberta — where every Pavone project is built.</figcaption>
+      </figure>
+    </div>
+    <dl class="stats">
+      <div><dd>6</dd><dt>developments listed</dt></div>
+      <div><dd>3</dd><dt>capital options</dt></div>
+      <div><dd>24 yrs</dd><dt>president's experience</dt></div>
+    </dl>
+  </div>
+</section>
+<section class="flow section" aria-labelledby="flow-heading">
+  <div class="wrap">
+    <p class="eyebrow">Start here</p>
+    <h2 id="flow-heading">Three steps, in order</h2>
+    <ol class="steps">
+      <li><span class="num" aria-hidden="true">1</span><h3>Review the developments</h3>
+        <p>See what is in progress, what is complete, and where each project sits in Edmonton.</p>
+        <a href="#developments">View developments</a></li>
+      <li><span class="num" aria-hidden="true">2</span><h3>Choose how to participate</h3>
+        <p>Compare preferred equity, direct ownership, and fully secured lending — minimums up front.</p>
+        <a href="#invest">Compare capital options</a></li>
+      <li><span class="num" aria-hidden="true">3</span><h3>Talk to Pavone</h3>
+        <p>Call or send an enquiry for current availability and full terms. No obligation.</p>
+        <a href="#contact">Contact Pavone</a></li>
+    </ol>
+  </div>
+</section>
 
-.pcard{border-radius:6px}.aboutimg>img:first-child{border-radius:6px}.inv{border-radius:6px}.person{border-radius:6px}.cbox{border-radius:6px}input,textarea{border-radius:6px}
-@media(min-width:901px){.pcard:nth-child(1),.pcard:nth-child(4){grid-column:span 2}.pcard:nth-child(1) .pimg,.pcard:nth-child(4) .pimg{height:340px}}
-</style>
-<style id="design-system-2026">
-/* Apple HIG primary (usability/accessibility); 8pt spacing scale consistent with Atlassian/Carbon, on Fluent/Material 4px base. No mixed scales. */
-:root{--ds-1:8px;--ds-2:16px;--ds-3:24px;--ds-4:32px;--ds-6:48px;--ds-8:64px;--ds-touch:44px;--ds-radius:16px}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
-p,li{line-height:1.6}
-h1,h2,h3{line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
-img,video{max-width:100%;height:auto}
-a,button,input,select,textarea{min-height:var(--ds-touch)}
-button,input,select,textarea{font:inherit}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:4px}
-@media(max-width:640px){body{font-size:16px}h1{font-size:clamp(32px,9vw,44px)!important}h2{font-size:clamp(24px,7vw,32px)!important}section{padding-top:var(--ds-6)!important;padding-bottom:var(--ds-6)!important}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-</style>
-</head><body><div style='background:#fffff0;color:#0f2a43;text-align:center;padding:9px;font-weight:850'>Option 1 — Cinematic Editorial · Ivory & navy (provisional) · <a href='index.html'>Compare all 3</a></div>
-<header><a class="brand" href="#top" aria-label="Pavone Capital — home"><b>Pavone Capital</b></a>
-<nav><a href="#about">About</a><a href="#developments">Developments</a><a href="#invest">Invest</a><a href="#team">Team</a></nav><a class="call" href="tel:+17809937249">☎ 780-993-7249</a></header>
-<main id="top">
-<section class="hero"><img class="heroimg" src="https://roadtripalberta.com/wp-content/uploads/2019/09/Edmonton-River-Valley-Summer-homepage.jpg" alt="Edmonton skyline and architecture"><div class="shade"></div><div class="herotext">
-<p class="eyebrow">Edmonton, Alberta · Trust. Stability. Profitability.</p><h1>Edmonton landmarks,<br>built with intention.</h1>
-<p class="lead">A development company specialized in creating value in Edmonton real estate. We take the guesswork out of investing — landmark developments, strategically located for profit, income and growth.</p>
-<div class="actions"><a class="btn gold" href="#developments">See developments ↓</a><a class="btn glass" href="#invest">Ways to invest</a></div>
-<div class="stats"><div><b>6</b><span>developments</span></div><div><b>3</b><span>capital options</span></div><div><b>24 yrs</b><span>president's experience</span></div><div><b>9–5</b><span>Mon–Fri</span></div></div></div></section>
-<section class="strip"><figure><img loading="lazy" src="https://roadtripalberta.com/wp-content/uploads/2019/09/Edmonton-River-Valley-Summer-homepage.jpg" alt="Edmonton and architecture gallery photo"></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80" alt="Edmonton and architecture gallery photo"></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80" alt="Edmonton and architecture gallery photo"></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=80" alt="Edmonton and architecture gallery photo"></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80" alt="Edmonton and architecture gallery photo"></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80" alt="Edmonton and architecture gallery photo"></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1200&q=80" alt="Edmonton and architecture gallery photo"></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=80" alt="Edmonton and architecture gallery photo"></figure></section>
-<section id="about" class="about"><div class="aboutimg"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=80" alt="Bright modern interior"><img class="small" src="https://roadtripalberta.com/wp-content/uploads/2019/09/Edmonton-River-Valley-Summer-homepage.jpg" alt="Edmonton river valley skyline"></div>
-<div><p class="eyebrow">About Pavone</p><h2>Private-equity real estate, with a local eye.</h2>
-<p class="lead">We partner with high-net-worth individuals, institutional funds and industry professionals — medical practitioners, attorneys and business owners — to deliver exceptional risk-adjusted returns.</p>
-<p>Through active investment and development, partners co-invest in Edmonton's transformative architectural landmarks. Completed and upcoming projects, plus the upcoming Pavone Homes Showhome.</p>
-<div class="chips"><span>✓ Edmonton based</span><span>✓ Purpose-built rental</span><span>✓ University-area focus</span></div></div></section>
-<section id="developments" class="section"><div class="sechead"><div><p class="eyebrow">Developments</p><h2>Places we're proud of</h2></div><p>Completed + active projects. Tap any card for full details.</p></div>
-<div class="pgrid"><article class="pcard"><div class="pimg"><img loading="lazy" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" alt="Illustrative architecture photo for Pavone Garneau"><span>In Progress</span></div><div class="pbody"><h3>Pavone Garneau</h3><p class="addr">⌖ 11108 81 Ave, Edmonton</p><p class="spec">19,200 sq.ft · Lots: 2 · RMH23 · 16 Units</p><details><summary>Project details</summary><p>Expected to be approximately 16 units of purpose-built rental multifamily townhomes. This project is in the design phase of development. Located steps from the University of Alberta in the highly sought-after university community of Garneau. Expected to be available for rent summer 2028. Render inspiration.</p></details></div></article><article class="pcard"><div class="pimg"><img loading="lazy" src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80" alt="Illustrative architecture photo for Pavone Whyte Ave"><span>In Progress – Fully Subscribed</span></div><div class="pbody"><h3>Pavone Whyte Ave</h3><p class="addr">⌖ 10541 81 Ave NW, Edmonton, AB T6E 1X7</p><p class="spec">Site 17,424 sq.ft · Lots: 4 · RMH23 · Development: 3 Stories · 32 units</p><details><summary>Project details</summary><p>Purpose-built rental development strategically located one block from the Whyte Avenue entertainment and dining district and just minutes from the University of Alberta. Features 32 modern stacked townhouse units. Render inspiration.</p></details></div></article><article class="pcard"><div class="pimg"><img loading="lazy" src="https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=1200&q=80" alt="Illustrative architecture photo for Pavone Parkallen"><span>In Progress – Fully Subscribed</span></div><div class="pbody"><h3>Pavone Parkallen</h3><p class="addr">⌖ 6702 112 St NW, Edmonton, AB T6H 3J8</p><p class="spec">24 Units · Lots: 3 · RM16 · Stacked Townhouse</p><details><summary>Project details</summary><p>Modern Stacked Townhouse Concept. Approximately 24 meticulously designed units, promoting modern living while maximizing land efficiency. Prioritizes community, convenient access to local amenities, transit and abundant green spaces, fostering a vibrant urban lifestyle within a sustainable framework. Render inspiration.</p></details></div></article><article class="pcard"><div class="pimg"><img loading="lazy" src="https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1200&q=80" alt="Illustrative architecture photo for Pavone Queen Alexandra"><span>Complete</span></div><div class="pbody"><h3>Pavone Queen Alexandra</h3><p class="addr">⌖ 6702 112 St NW, Edmonton, AB T6H 3J8</p><p class="spec">24 Units listed · Lots: 2 · RM16 · Apartment · approx. 22,086 sq.ft</p><details><summary>Project details</summary><p>23-unit purpose-built multifamily development in the permitting process: thirteen 2-bedroom and ten 1-bedroom units. In the highly sought-after university community of Queen Alexandra, next to Ronald McDonald House, four blocks from Whyte Avenue, 10 minutes' walk from University of Alberta.</p></details></div></article><article class="pcard"><div class="pimg"><img loading="lazy" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80" alt="Illustrative architecture photo for Pavone Allendale"><span>Complete</span></div><div class="pbody"><h3>Pavone Allendale</h3><p class="addr">⌖ 10604 61 Ave NW, Edmonton, AB T6H 1L7</p><p class="spec">7,224 developed sq.ft · Lots: 3 · RF3 · Parking: 3-car garage with triple parking pad</p><details><summary>Project details</summary><p>Purpose-built rental completed in Allendale. Fully finished with suitable basements. All units have a separate private entrance, separate laundry and independent on-demand hot water tanks. Built to fill shortage of new townhouse-style high-quality product.</p></details></div></article><article class="pcard"><div class="pimg"><img loading="lazy" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80" alt="Illustrative architecture photo for University Land Assembly"><span>Complete</span></div><div class="pbody"><h3>University Land Assembly</h3><p class="addr">⌖ 10745 78 Ave NW, Edmonton, AB T6E 1P7</p><p class="spec">Site 13,068 sq.ft · Lots: 3 · RF3 · 4 Stories</p><details><summary>Project details</summary><p>Assembled in Queen Alexandra, next to Ronald McDonald House, four blocks from Whyte Avenue, 10 minutes' walk from University of Alberta. Prime development site with strong rezoning potential, successfully assembled and sold to Cameron Developments.</p></details></div></article></div></section>
-<section class="banner"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1800&q=80" alt="Luxury home at dusk"><div><p class="eyebrow">Capital Management</p><h2>Real estate is complicated.<br>Investing with Pavone isn't.</h2><p>Years of education and experience, applied to minimize risk and maximize profits — creativity and expertise in every deal.</p></div></section>
-<section id="invest" class="section"><div class="igrid"><article class="inv"><div class="icon">◐</div><p class="min">Minimum $100,000</p><h3>Preferred Equity</h3><details><summary>How it works</summary><p>Hold preferred equity shares and receive a dividend at a fixed rate of return monthly over the project, with repayment of original equity at the end of a predetermined schedule. For investors wanting a consistent specified monthly return over a predetermined period.</p></details></article><article class="inv"><div class="icon">⬢</div><p class="min">Minimum $500,000</p><h3>Direct Ownership / Limited Partnership</h3><details><summary>How it works</summary><p>Direct ownership in a project. Become a partner in development opportunities through limited partnerships, participate in full profits while having limited liability.</p></details></article><article class="inv"><div class="icon">⬣</div><p class="min">Minimum $250,000</p><h3>Fully Secured Lending</h3><details><summary>How it works</summary><p>Fully secured lender with guaranteed interest and principal payments, full security through mortgage registration on title. Maximum control to invest in deals matching preferred returns; payments deposited directly to investor's bank account as received.</p></details></article></div><p class="note">Details as shown on pavonecmd.com — contact Pavone for current availability and full terms.</p></section>
-<section id="team" class="section teamsec"><div class="sechead"><div><p class="eyebrow">Our Team</p><h2>Meet Pavone</h2></div><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1000&q=80" alt="Modern apartment interior"></div>
-<div class="tgrid"><article class="person"><div class="avatar">M</div><div><h3>Michael Pavone</h3><p class="role">B.Comm · President</p><p>24 years of real estate experience in all facets of development, management and sales.</p></div></article><article class="person"><div class="avatar">J</div><div><h3>Jocelyne Meier</h3><p class="role">Luxury Advisor</p><p>Experienced luxury advisor in Edmonton. Supports all marketing and client communication initiatives.</p></div></article><article class="person"><div class="avatar">A</div><div><h3>Avinash Dey</h3><p class="role">B.Sc · Technology Director</p><p>15 years in marketing and technology. Supports backend functions and operations.</p></div></article><article class="person"><div class="avatar">A</div><div><h3>Aleem Popatia</h3><p class="role">LLB · Legal Counsel</p><p>Broad corporate/commercial law practice: private M&A, corporate structuring, commercial lending, real estate purchase/sale, leasing and franchise law.</p></div></article><article class="person"><div class="avatar">A</div><div><h3>Anthony Cheng</h3><p class="role">Corporate Accountant</p><p></p></div></article><article class="person"><div class="avatar">R</div><div><h3>Rod Cruickshank</h3><p class="role">Corporate Lending</p><p></p></div></article></div></section>
-<section id="contact" class="contact"><img src="https://roadtripalberta.com/wp-content/uploads/2019/09/Edmonton-River-Valley-Summer-homepage.jpg" alt="Edmonton skyline"><div class="cbox"><p class="eyebrow">Get more information</p><h2>Let's talk.</h2>
-<p><b>☎</b> <a href="tel:+17809937249">+1 (780) 993-7249</a><br><b>✉</b> <a href="mailto:Michael@pavonecmd.com">Michael@pavonecmd.com</a><br><b>◷</b> Monday–Friday 09:00–17:00 · Edmonton, Alberta</p>
-<form action="mailto:Michael@pavonecmd.com" method="post" enctype="text/plain"><input name="Name" placeholder="Your name" required><input name="Phone" placeholder="Phone" type="tel"><input name="Email" placeholder="Email" type="email" required><textarea name="Message" placeholder="I'm interested in…" rows="3"></textarea><button class="btn gold">Send enquiry →</button></form></div></section>
-</main><footer><div><b style="font-family:Georgia,serif;font-size:24px;letter-spacing:.06em">Pavone Capital</b><br>Trust. Stability. Profitability.</div><div>780-993-7249 · Michael@pavonecmd.com<br><small>Mockup · data from pavonecmd.com · imagery illustrative, replace with client project photos</small></div></footer>
-</body></html>
+<section class="section" id="about" aria-labelledby="about-heading">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">About Pavone</p>
+      <h2 id="about-heading">Private-equity real estate, with a local eye.</h2>
+      <p class="lead" style="margin-top:16px">We partner with high-net-worth individuals, institutional funds and industry professionals — medical practitioners, attorneys and business owners — to deliver exceptional risk-adjusted returns.</p>
+      <p>Through active investment and development, partners co-invest in Edmonton's transformative architectural landmarks: completed and upcoming projects, plus the upcoming Pavone Homes Showhome.</p>
+      <ul class="chips">
+        <li>Edmonton based</li>
+        <li>Purpose-built rental</li>
+        <li>University-area focus</li>
+      </ul>
+    </div>
+    <figure style="margin:0">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80" alt="Bright modern residential interior" width="1200" height="900">
+      <figcaption>Illustrative interior — replace with client project photography.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="developments" aria-labelledby="dev-heading" style="background:var(--paper);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Developments</p><h2 id="dev-heading">Places we're proud of</h2></div>
+      <p class="lead">Completed and active projects. Filter by status, then open any card for full details. Photos are illustrative renders.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter developments by status">
+      <button type="button" data-filter="all" aria-pressed="true">All (6)</button>
+      <button type="button" data-filter="in-progress" aria-pressed="false">In progress (3)</button>
+      <button type="button" data-filter="complete" aria-pressed="false">Complete (3)</button>
+    </div>
+    <p class="filter-status" id="filter-status" aria-live="polite">Showing all 6 developments.</p>
+    <div class="grid" id="dev-grid">
+      <article class="card" data-status="in-progress">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" alt="Illustrative architecture photo for Pavone Garneau" width="1200" height="750">
+        <div class="card-body">
+          <span class="pill">In progress</span>
+          <h3>Pavone Garneau</h3>
+          <p class="addr">11108 81 Ave, Edmonton</p>
+          <p class="spec">19,200 sq.ft · 2 lots · RMH23 · 16 units</p>
+          <details><summary>Project details</summary><p>Approximately 16 units of purpose-built rental multifamily townhomes, in the design phase. Steps from the University of Alberta in Garneau. Expected available for rent summer 2028.</p></details>
+        </div>
+      </article>
+      <article class="card" data-status="in-progress">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80" alt="Illustrative architecture photo for Pavone Whyte Ave" width="1200" height="750">
+        <div class="card-body">
+          <span class="pill">In progress · Fully subscribed</span>
+          <h3>Pavone Whyte Ave</h3>
+          <p class="addr">10541 81 Ave NW, Edmonton, AB T6E 1X7</p>
+          <p class="spec">Site 17,424 sq.ft · 4 lots · RMH23 · 3 stories · 32 units</p>
+          <details><summary>Project details</summary><p>Purpose-built rental one block from the Whyte Avenue entertainment and dining district, minutes from the University of Alberta. 32 modern stacked townhouse units.</p></details>
+        </div>
+      </article>
+      <article class="card" data-status="in-progress">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=1200&q=80" alt="Illustrative architecture photo for Pavone Parkallen" width="1200" height="750">
+        <div class="card-body">
+          <span class="pill">In progress · Fully subscribed</span>
+          <h3>Pavone Parkallen</h3>
+          <p class="addr">6702 112 St NW, Edmonton, AB T6H 3J8</p>
+          <p class="spec">24 units · 3 lots · RM16 · Stacked townhouse</p>
+          <details><summary>Project details</summary><p>Modern stacked townhouse concept: approximately 24 units maximizing land efficiency, with convenient access to amenities, transit and green space.</p></details>
+        </div>
+      </article>
+      <article class="card" data-status="complete">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1200&q=80" alt="Illustrative architecture photo for Pavone Queen Alexandra" width="1200" height="750">
+        <div class="card-body">
+          <span class="pill">Complete</span>
+          <h3>Pavone Queen Alexandra</h3>
+          <p class="addr">6702 112 St NW, Edmonton, AB T6H 3J8</p>
+          <p class="spec">24 units listed · 2 lots · RM16 · Apartment · approx. 22,086 sq.ft</p>
+          <details><summary>Project details</summary><p>23-unit purpose-built multifamily development: thirteen 2-bedroom and ten 1-bedroom units. Next to Ronald McDonald House, four blocks from Whyte Avenue, a 10-minute walk from the University of Alberta.</p></details>
+        </div>
+      </article>
+      <article class="card" data-status="complete">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80" alt="Illustrative architecture photo for Pavone Allendale" width="1200" height="750">
+        <div class="card-body">
+          <span class="pill">Complete</span>
+          <h3>Pavone Allendale</h3>
+          <p class="addr">10604 61 Ave NW, Edmonton, AB T6H 1L7</p>
+          <p class="spec">7,224 developed sq.ft · 3 lots · RF3 · 3-car garage with triple parking pad</p>
+          <details><summary>Project details</summary><p>Purpose-built rental, fully finished with suitable basements. Every unit has a separate private entrance, separate laundry and independent on-demand hot water.</p></details>
+        </div>
+      </article>
+      <article class="card" data-status="complete">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80" alt="Illustrative architecture photo for University Land Assembly" width="1200" height="750">
+        <div class="card-body">
+          <span class="pill">Complete</span>
+          <h3>University Land Assembly</h3>
+          <p class="addr">10745 78 Ave NW, Edmonton, AB T6E 1P7</p>
+          <p class="spec">Site 13,068 sq.ft · 3 lots · RF3 · 4 stories</p>
+          <details><summary>Project details</summary><p>Assembled in Queen Alexandra, next to Ronald McDonald House, four blocks from Whyte Avenue. Prime development site with strong rezoning potential, assembled and sold to Cameron Developments.</p></details>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section dark" id="invest" aria-labelledby="invest-heading">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Capital management</p><h2 id="invest-heading">Three ways to participate</h2></div>
+      <p class="lead">Real estate is complicated. Investing with Pavone isn't. Minimums are shown up front — open any option for how it works.</p>
+    </div>
+    <div class="grid">
+      <article class="inv">
+        <p class="min">Minimum $100,000</p>
+        <h3>Preferred Equity</h3>
+        <details><summary>How it works</summary><p>Hold preferred equity shares and receive a dividend at a fixed rate of return monthly over the project, with repayment of original equity at the end of a predetermined schedule. For investors wanting a consistent specified monthly return over a predetermined period.</p></details>
+        <a class="btn btn-light" href="mailto:Michael@pavonecmd.com?subject=Preferred%20Equity%20enquiry">Ask about Preferred Equity</a>
+      </article>
+      <article class="inv">
+        <p class="min">Minimum $500,000</p>
+        <h3>Direct Ownership / Limited Partnership</h3>
+        <details><summary>How it works</summary><p>Direct ownership in a project. Become a partner in development opportunities through limited partnerships, participate in full profits while having limited liability.</p></details>
+        <a class="btn btn-light" href="mailto:Michael@pavonecmd.com?subject=Direct%20Ownership%20enquiry">Ask about Direct Ownership</a>
+      </article>
+      <article class="inv">
+        <p class="min">Minimum $250,000</p>
+        <h3>Fully Secured Lending</h3>
+        <details><summary>How it works</summary><p>Fully secured lender with guaranteed interest and principal payments, full security through mortgage registration on title. Payments deposited directly to the investor's bank account as received.</p></details>
+        <a class="btn btn-light" href="mailto:Michael@pavonecmd.com?subject=Fully%20Secured%20Lending%20enquiry">Ask about Secured Lending</a>
+      </article>
+    </div>
+    <p class="note">Details as shown on pavonecmd.com — contact Pavone for current availability and full terms.</p>
+  </div>
+</section>
+
+<section class="section" id="team" aria-labelledby="team-heading">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Our team</p><h2 id="team-heading">Meet Pavone</h2></div>
+      <p class="lead">Development, marketing, technology, legal and lending — the people behind each project.</p>
+    </div>
+    <div class="grid">
+      <article class="person"><div class="avatar" aria-hidden="true">M</div><div><h3>Michael Pavone</h3><p class="role">B.Comm · President</p><p>24 years of real estate experience in all facets of development, management and sales.</p></div></article>
+      <article class="person"><div class="avatar" aria-hidden="true">J</div><div><h3>Jocelyne Meier</h3><p class="role">Luxury Advisor</p><p>Experienced luxury advisor in Edmonton. Supports all marketing and client communication initiatives.</p></div></article>
+      <article class="person"><div class="avatar" aria-hidden="true">A</div><div><h3>Avinash Dey</h3><p class="role">B.Sc · Technology Director</p><p>15 years in marketing and technology. Supports backend functions and operations.</p></div></article>
+      <article class="person"><div class="avatar" aria-hidden="true">A</div><div><h3>Aleem Popatia</h3><p class="role">LLB · Legal Counsel</p><p>Broad corporate/commercial law practice: private M&amp;A, corporate structuring, commercial lending, real estate purchase/sale, leasing and franchise law.</p></div></article>
+      <article class="person"><div class="avatar" aria-hidden="true">A</div><div><h3>Anthony Cheng</h3><p class="role">Corporate Accountant</p></div></article>
+      <article class="person"><div class="avatar" aria-hidden="true">R</div><div><h3>Rod Cruickshank</h3><p class="role">Corporate Lending</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact" aria-labelledby="contact-heading" style="background:var(--paper);border-top:1px solid var(--line)">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">Get more information</p>
+      <h2 id="contact-heading">Talk to Pavone</h2>
+      <p class="lead" style="margin-top:16px">Ask about a development, a capital option, or current availability. Prefer to talk? Call during business hours.</p>
+      <ul class="contact-list">
+        <li><span class="k">Phone</span><a href="tel:+17809937249">+1 (780) 993-7249</a></li>
+        <li><span class="k">Email</span><a href="mailto:Michael@pavonecmd.com">Michael@pavonecmd.com</a></li>
+        <li><span class="k">Hours</span><span>Monday–Friday, 09:00–17:00 · Edmonton, Alberta</span></li>
+      </ul>
+    </div>
+    <form action="mailto:Michael@pavonecmd.com" method="post" enctype="text/plain">
+      <p class="hint">Fields marked * are required.</p>
+      <div class="field">
+        <label for="f-name">Your name *</label>
+        <input id="f-name" name="Name" type="text" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="f-email">Email *</label>
+        <input id="f-email" name="Email" type="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="f-phone">Phone <span class="hint">(optional)</span></label>
+        <input id="f-phone" name="Phone" type="tel" autocomplete="tel">
+      </div>
+      <div class="field">
+        <label for="f-message">What are you interested in?</label>
+        <textarea id="f-message" name="Message" rows="4" placeholder="e.g. Preferred Equity, or Pavone Garneau"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">Send enquiry by email</button>
+      <p class="form-note">This opens your email app with the enquiry addressed to Michael@pavonecmd.com — nothing is sent until you press send there.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top">Pavone Capital</a>
+        <p style="margin-top:8px">Trust. Stability. Profitability.</p>
+        <p style="margin-top:8px">Edmonton real-estate development &amp; capital management.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="#developments">Developments</a></li>
+          <li><a href="#invest">Invest</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p><a href="tel:+17809937249" style="color:var(--ivory);font-weight:700;display:inline-flex;align-items:center;min-height:44px">+1 (780) 993-7249</a></p>
+        <p><a href="mailto:Michael@pavonecmd.com" style="color:var(--ivory);font-weight:700;display:inline-flex;align-items:center;min-height:44px">Michael@pavonecmd.com</a></p>
+        <p>Monday–Friday, 09:00–17:00<br>Edmonton, Alberta</p>
+      </div>
+    </div>
+    <p class="small">Mockup · Data from pavonecmd.com · Imagery illustrative — replace with client project photos · <a href="#top" style="color:var(--ivory)">Back to top</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Mobile menu: labelled button, aria-expanded, Escape closes and returns focus.
+  var btn=document.getElementById('menu-btn'),nav=document.getElementById('primary-nav');
+  var mq=window.matchMedia('(max-width:820px)');
+  function sync(){ if(mq.matches){ nav.hidden = btn.getAttribute('aria-expanded')!=='true'; } else { nav.hidden=false; } }
+  btn.addEventListener('click',function(){
+    var open=btn.getAttribute('aria-expanded')==='true';
+    btn.setAttribute('aria-expanded',String(!open));
+    btn.textContent=open?'Menu':'Close';
+    sync();
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.closest('a')&&mq.matches){ btn.setAttribute('aria-expanded','false'); btn.textContent='Menu'; sync(); }
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&btn.getAttribute('aria-expanded')==='true'){
+      btn.setAttribute('aria-expanded','false'); btn.textContent='Menu'; sync(); btn.focus();
+    }
+  });
+  if(mq.addEventListener) mq.addEventListener('change',sync);
+  sync();
+
+  // Development filter: pressed state + live-region count, no page reload.
+  var buttons=document.querySelectorAll('.filters button');
+  var cards=document.querySelectorAll('#dev-grid .card');
+  var status=document.getElementById('filter-status');
+  var labels={'all':'Showing all 6 developments.','in-progress':'Showing 3 developments in progress.','complete':'Showing 3 complete developments.'};
+  buttons.forEach(function(b){
+    b.addEventListener('click',function(){
+      buttons.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      var f=b.getAttribute('data-filter');
+      cards.forEach(function(c){ c.hidden = f!=='all' && c.getAttribute('data-status')!==f; });
+      status.textContent=labels[f];
+    });
+  });
+})();
+</script>
+</body>
+</html>
